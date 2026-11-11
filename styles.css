@@ -689,10 +689,7 @@ body {
   height: 100%;
   object-fit: cover;
 
-  filter:
-    grayscale(1)
-    contrast(1.06)
-    brightness(.80);
+  filter: none;
 
   transform: scale(1.01);
 
@@ -766,10 +763,7 @@ body {
 
 .team-member:hover .team-photo {
   transform: scale(1.055);
-  filter:
-    grayscale(.35)
-    contrast(1.03)
-    brightness(.95);
+  filter: none;
 }
 
 .team-member:hover .member-arrow {
@@ -1152,10 +1146,7 @@ body {
   object-fit: cover;
   object-position: center;
 
-  filter:
-    grayscale(.82)
-    contrast(1.06)
-    brightness(.78);
+  filter: none;
 
   transform: scale(1.005);
 
@@ -1168,10 +1159,7 @@ body {
 .team-group-image {
   transform: scale(1.025);
 
-  filter:
-    grayscale(.40)
-    contrast(1.03)
-    brightness(.90);
+  filter: none;
 }
 
 .team-group-shade {
