@@ -31,7 +31,7 @@ body {
 
 .hero-scroll {
   position: relative;
-  height: 360vh;
+  height: 280vh;
   background: #050505;
 }
 
@@ -59,7 +59,7 @@ body {
       rgba(0, 0, 0, calc(.72 - var(--scroll) * .35)),
       rgba(0, 0, 0, calc(.82 - var(--scroll) * .35))
     ),
-    url("main.png") center 48% / cover no-repeat;
+    url("main.webp") center 48% / cover no-repeat;
 
   opacity: clamp(
     0,
@@ -583,22 +583,6 @@ body {
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-
-  .background {
-    transform: none;
-  }
-
-  .word {
-    letter-spacing: .18em;
-  }
-
-  #three-canvas {
-    transform: none;
-  }
-}
-
-
 /* =========================================================
    FUTURE INDIVIDUAL TEAM MEMBER CARDS
    Currently unused, intentionally kept for later.
@@ -1086,7 +1070,7 @@ body {
   margin: 0;
 
   font-size:
-    clamp(3.8rem, 8vw, 9rem);
+    clamp(3.8rem, 6.6vw, 9rem);
 
   font-weight: 100;
 
@@ -1359,4 +1343,18 @@ body {
       58px;
   }
 
+}
+
+/* Keep the title and Earth visible without WebGL or motion. */
+.static-hero .hero-scroll { height: 100vh; }
+.static-hero .background { opacity: 1; transform: none; }
+.static-hero .model-stage { display: none; }
+.static-hero .word-wrap { opacity: 1; padding: 0; }
+.static-hero .word { font-size: min(10vw, 9rem); letter-spacing: .08em; padding-left: .08em; }
+.static-hero .hint { opacity: .45; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; }
+  .broll-section .broll-video { opacity: 1; transform: none; }
 }
